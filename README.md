@@ -1,23 +1,15 @@
-## АРК: Транспортная логистика OnLine
+# ⚠️ Репозиторий заморожен (архив)
 
-Системное решение для управления транспортно-логистическим бизнесом
+Сайт arctl.ru ведётся в новом месте:
 
-### Контакты и поддержка
+- **Репозиторий:** https://sourcecraft.dev/arctl-ru-cloud/www-arctl-online
+  (git: `https://git.sourcecraft.dev/arctl-ru-cloud/www-arctl-online.git`)
+- **Сайт:** https://arctl.ru — адрес не изменился
 
-Не все понятно или что-то не получается?
-Прочитайте [документацию](https://arctl.github.io/arctl-docs/)
-или пишите [нам](https://arctl.ru/order/) и мы поможем Вам разобраться.
+Здесь оставлена архивная копия старой версии сайта (Jekyll) на дату переезда.
+Репозиторий переведён в режим «только чтение» (архив GitHub): пуш, issues и
+pull request'ы недоступны.
 
-При написании документации использованы:
-
-- [github](https://github.com/)
-- [jekyllrb.com](https://jekyllrb.com/)
-- [mademistakes.com](https://mademistakes.com/)
-- [mmistakes.github.io](https://mmistakes.github.io/minimal-mistakes/) 
-- [github.com/mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes)
-- [pages.github](https://pages.github.com/)
-- [atom](https://github.com/atom/atom)
-- [gitHub desktop](https://desktop.github.com/)
-- [linter-markdown](https://atom.io/packages/linter-markdown)
-- [linter-remark](https://atom.io/packages/linter-remark)
-- [visual studio code](https://code.visualstudio.com/)
+Документация системы — https://docs.arctl.ru.
+Поддержка: [arctl.ru/contacts/](https://arctl.ru/contacts/),
+телеграм [t.me/arctl](https://t.me/arctl).
